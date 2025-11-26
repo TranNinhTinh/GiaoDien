@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lịch Chiếu Phim</title>
+    <link rel="stylesheet" href="hien-thi-lich-chieu.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <nav class="nav-menu">
+                    <a href="#">Trang chủ</a>
+                    <a href="#" class="active">Lịch chiếu</a>
+                    <a href="#">Phim</a>
+                    <a href="#">Khuyến mãi</a>
+                    <a href="#">Liên hệ</a>
+                </nav>
+                <div class="header-actions">
+                    <button class="btn-search"><i class="fas fa-search"></i></button>
+                    <button class="btn-user"><i class="fas fa-user"></i></button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>LỊCH CHIẾU PHIM</h1>
+            <p>Đặt vé ngay hôm nay để không bỏ lỡ những bộ phim hay nhất</p>
+        </div>
+    </section>
+
+    <!-- Date Filter -->
+    <section class="date-filter">
+        <div class="container">
+            <div class="date-list">
+                <button class="date-item">
+                    <span class="day">T2</span>
+                    <span class="date">20/11</span>
+                </button>
+                <button class="date-item">
+                    <span class="day">T3</span>
+                    <span class="date">21/11</span>
+                </button>
+                <button class="date-item">
+                    <span class="day">T4</span>
+                    <span class="date">22/11</span>
+                </button>
+                <button class="date-item active">
+                    <span class="day">T5</span>
+                    <span class="date">23/11</span>
+                </button>
+                <button class="date-item">
+                    <span class="day">T6</span>
+                    <span class="date">24/11</span>
+                </button>
+                <button class="date-item">
+                    <span class="day">T7</span>
+                    <span class="date">25/11</span>
+                </button>
+                <button class="date-item">
+                    <span class="day">CN</span>
+                    <span class="date">26/11</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Schedule Section -->
+    <section class="schedule-section">
+        <div class="container">
+            <!-- Movie 1 -->
+            <div class="movie-schedule">
+                <div class="movie-card">
+                    <div class="movie-poster">
+                        <img src="https://image.tmdb.org/t/p/w500/or06FN3Dka5tukK1e9sl16pB3iy.jpg" alt="Avengers: Endgame">
+                        <div class="movie-rating">
+                            <i class="fas fa-star"></i>
+                            <span>8.4</span>
+                        </div>
+                    </div>
+                    <div class="movie-info">
+                        <h3>Avengers: Endgame</h3>
+                        <div class="movie-meta">
+                            <span><i class="fas fa-clock"></i> 181 phút</span>
+                            <span><i class="fas fa-tag"></i> Hành động, Phiêu lưu</span>
+                        </div>
+                        <p class="movie-description">
+                            Sau sự kiện tàn khốc của Infinity War, các siêu anh hùng còn sống sót tập hợp lại 
+                            để đối đầu với Thanos một lần nữa trong nỗ lực thay đổi quá khứ và cứu vãn vũ trụ.
+                        </p>
+                        <button class="btn-trailer">
+                            <i class="fas fa-play"></i> Xem Trailer
+                        </button>
+                    </div>
+                </div>
+                <div class="showtimes">
+                    <h4><i class="fas fa-calendar-alt"></i> Lịch chiếu - Thứ 5, 23/11/2025</h4>
+                    <div class="cinema-times">
+                        <div class="cinema-item">
+                            <h5>Phòng 1 - IMAX</h5>
+                            <div class="time-slots">
+                                <button class="time-slot">
+                                    <span class="time">14:00</span>
+                                    <span class="price">150,000đ</span>
+                                </button>
+                                <button class="time-slot">
+                                    <span class="time">17:30</span>
+                                    <span class="price">150,000đ</span>
+                                </button>
+                                <button class="time-slot sold-out">
+                                    <span class="time">21:00</span>
+                                    <span class="price">Hết vé</span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="cinema-item">
+                            <h5>Phòng 3 - 2D</h5>
+                            <div class="time-slots">
+                                <button class="time-slot">
+                                    <span class="time">15:30</span>
+                                    <span class="price">100,000đ</span>
+                                </button>
+                                <button class="time-slot">
+                                    <span class="time">19:00</span>
+                                    <span class="price">100,000đ</span>
+                                </button>
+                                <button class="time-slot">
+                                    <span class="time">22:30</span>
+                                    <span class="price">100,000đ</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Movie 2 -->
+            <div class="movie-schedule">
+                <div class="movie-card">
+                    <div class="movie-poster">
+                        <img src="https://image.tmdb.org/t/p/w500/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg" alt="Spider-Man: No Way Home">
+                        <div class="movie-rating">
+                            <i class="fas fa-star"></i>
+                            <span>8.3</span>
+                        </div>
+                    </div>
+                    <div class="movie-info">
+                        <h3>Spider-Man: No Way Home</h3>
+                        <div class="movie-meta">
+                            <span><i class="fas fa-clock"></i> 148 phút</span>
+                            <span><i class="fas fa-tag"></i> Hành động, Siêu anh hùng</span>
+                        </div>
+                        <p class="movie-description">
+                            Peter Parker phải đối mặt với hậu quả khi danh tính thật của anh bị tiết lộ. 
+                            Cậu tìm đến Doctor Strange để xin giúp đỡ, nhưng mọi thứ trở nên nguy hiểm hơn bao giờ hết.
+                        </p>
+                        <button class="btn-trailer">
+                            <i class="fas fa-play"></i> Xem Trailer
+                        </button>
+                    </div>
+                </div>
+                <div class="showtimes">
+                    <h4><i class="fas fa-calendar-alt"></i> Lịch chiếu - Thứ 5, 23/11/2025</h4>
+                    <div class="cinema-times">
+                        <div class="cinema-item">
+                            <h5>Phòng 2 - 3D</h5>
+                            <div class="time-slots">
+                                <button class="time-slot">
+                                    <span class="time">13:00</span>
+                                    <span class="price">120,000đ</span>
+                                </button>
+                                <button class="time-slot">
+                                    <span class="time">16:30</span>
+                                    <span class="price">120,000đ</span>
+                                </button>
+                                <button class="time-slot">
+                                    <span class="time">20:00</span>
+                                    <span class="price">120,000đ</span>
+                                </button>
+                                <button class="time-slot">
+                                    <span class="time">23:00</span>
+                                    <span class="price">120,000đ</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Movie 3 -->
+            <div class="movie-schedule">
+                <div class="movie-card">
+                    <div class="movie-poster">
+                        <img src="https://image.tmdb.org/t/p/w500/74xTEgt7R36Fpooo50r9T25onhq.jpg" alt="The Batman">
+                        <div class="movie-rating">
+                            <i class="fas fa-star"></i>
+                            <span>7.9</span>
+                        </div>
+                    </div>
+                    <div class="movie-info">
+                        <h3>The Batman</h3>
+                        <div class="movie-meta">
+                            <span><i class="fas fa-clock"></i> 176 phút</span>
+                            <span><i class="fas fa-tag"></i> Hành động, Tội phạm</span>
+                        </div>
+                        <p class="movie-description">
+                            Trong năm thứ hai làm người bảo vệ công lý, Batman khám phá những bí mật đen tối 
+                            về tham nhũng ở Gotham City trong khi điều tra vụ án của kẻ giết người hàng loạt Riddler.
+                        </p>
+                        <button class="btn-trailer">
+                            <i class="fas fa-play"></i> Xem Trailer
+                        </button>
+                    </div>
+                </div>
+                <div class="showtimes">
+                    <h4><i class="fas fa-calendar-alt"></i> Lịch chiếu - Thứ 5, 23/11/2025</h4>
+                    <div class="cinema-times">
+                        <div class="cinema-item">
+                            <h5>Phòng 3 - 2D</h5>
+                            <div class="time-slots">
+                                <button class="time-slot">
+                                    <span class="time">12:00</span>
+                                    <span class="price">100,000đ</span>
+                                </button>
+                                <button class="time-slot">
+                                    <span class="time">16:00</span>
+                                    <span class="price">100,000đ</span>
+                                </button>
+                                <button class="time-slot">
+                                    <span class="time">20:30</span>
+                                    <span class="price">100,000đ</span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="cinema-item">
+                            <h5>Phòng 4 - 2D</h5>
+                            <div class="time-slots">
+                                <button class="time-slot">
+                                    <span class="time">14:30</span>
+                                    <span class="price">100,000đ</span>
+                                </button>
+                                <button class="time-slot">
+                                    <span class="time">18:45</span>
+                                    <span class="price">100,000đ</span>
+                                </button>
+                                <button class="time-slot sold-out">
+                                    <span class="time">22:15</span>
+                                    <span class="price">Hết vé</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <p>Hệ thống rạp chiếu phim hiện đại với công nghệ tiên tiến nhất</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Liên kết</h4>
+                    <ul>
+                        <li><a href="#">Giới thiệu</a></li>
+                        <li><a href="#">Lịch chiếu</a></li>
+                        <li><a href="#">Khuyến mãi</a></li>
+                        <li><a href="#">Tin tức</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Hỗ trợ</h4>
+                    <ul>
+                        <li><a href="#">Câu hỏi thường gặp</a></li>
+                        <li><a href="#">Chính sách bảo mật</a></li>
+                        <li><a href="#">Điều khoản sử dụng</a></li>
+                        <li><a href="#">Liên hệ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Liên hệ</h4>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-phone"></i> 1900-xxxx</li>
+                        <li><i class="fas fa-envelope"></i> info@cinema.vn</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Hà Nội, Việt Nam</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
